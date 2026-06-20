@@ -1,2 +1,3 @@
-<img width="1744" height="981" alt="Screenshot (248)" src="https://github.com/user-attachments/assets/a59b442d-7d20-4775-92b7-5637b6c1453f" />
+<img width="1416" height="796" alt="Screenshot (251)" src="https://github.com/user-attachments/assets/1d0dec39-95fd-4dac-866c-457803d2a2af" />
+
 
